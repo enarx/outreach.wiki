@@ -7,3 +7,4 @@ It is currently used to store outreach meeting notes.
 - [2020-06-05 Outreach meeting](https://github.com/enarx/outreach/wiki/2020-06-05)
 - [2020-06-19 Outreach meeting](https://github.com/enarx/outreach/wiki/2020-06-19)
 - [2020-06-26 Outreach meeting](https://github.com/enarx/outreach/wiki/2020-06-26)
+- [2020-07-09 Outreach meeting](https://github.com/enarx/outreach/wiki/2020-07-09)
