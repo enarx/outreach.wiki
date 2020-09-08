@@ -11,3 +11,4 @@ It is currently used to store outreach meeting notes.
 - [2020-07-16 Outreach meeting](https://github.com/enarx/outreach/wiki/2020-07-16)
 - [2020-08-18 Outreach meeting](https://github.com/enarx/outreach/wiki/2020-08-18)
 - [2020-08-25 Outreach meeting](https://github.com/enarx/outreach/wiki/2020-08-25)
+- [2020-09-08 Outreach meeting](https://github.com/enarx/outreach/wiki/2020-09-08)
