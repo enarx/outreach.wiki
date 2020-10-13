@@ -19,3 +19,5 @@ This wiki is currently used to store outreach meeting notes.
 - [2020-08-25 Outreach meeting](https://github.com/enarx/outreach/wiki/2020-08-25)
 - [2020-09-08 Outreach meeting](https://github.com/enarx/outreach/wiki/2020-09-08)
 - [2020-09-15 Outreach meeting](https://github.com/enarx/outreach/wiki/2020-09-15)
+- [2020-09-29 Outreach meeting](https://github.com/enarx/outreach/wiki/2020-09-29)
+- [2020-10-13 Outreach meeting](https://github.com/enarx/outreach/wiki/2020-10-13)
