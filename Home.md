@@ -1,6 +1,6 @@
 Welcome to the Enarx outreach wiki.
 
-The outreach meeting happens every other Tuesday, on [Google Meet](https://meet.google.com/nmb-vpdw-cto).  
+The outreach meeting happens every other Tuesday, on [Jitsi](https://meet.jit.si/EnarxOutreach).  
 You can use this [Google Calendar](https://calendar.google.com/calendar/embed?src=leatqk15m1f34loatvatftkm48%40group.calendar.google.com&ctz=America%2FNew_York) to check whether the meeting is happening or not (no account required).
 
 As always, please join the [Enarx chat](https://chat.enarx.dev) for more information, to get to know the community and find ways to get involved in all things Enarx.
