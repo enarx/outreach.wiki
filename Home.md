@@ -1,4 +1,4 @@
-> ⚠️ **Note:** Outreach meetings notes are now available at: https://enarx.dev/resources/tags/meeting
+> ⚠️ **Note:** Outreach meeting notes are now available at: https://enarx.dev/resources/tags/meeting
 
 Welcome to the Enarx outreach wiki.
 
