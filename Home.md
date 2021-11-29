@@ -8,8 +8,9 @@ As always, please join the [Enarx chat](https://chat.enarx.dev) for more informa
 
 This wiki was used to store outreach meeting notes. They are now listed at:
 
+https://enarx.dev/resources/tags/meeting
 
-## meeting notes
+## Past meeting notes
 - [2020-05-29 Outreach meeting](https://github.com/enarx/outreach/wiki/2020-05-29)
 - [2020-06-05 Outreach meeting](https://github.com/enarx/outreach/wiki/2020-06-05)
 - [2020-06-19 Outreach meeting](https://github.com/enarx/outreach/wiki/2020-06-19)
