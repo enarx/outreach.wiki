@@ -1,12 +1,13 @@
 Welcome to the Enarx outreach wiki.
 
-The outreach meeting happens every other Tuesday, on [Jitsi Meet](https://meet.jit.si/EnarxOutreach).  
+The outreach meeting happens every other Tuesday or Wednesday, on [Jitsi Meet](https://meet.jit.si/EnarxOutreach).  
 You can use this [Google Calendar](https://calendar.google.com/calendar/embed?src=leatqk15m1f34loatvatftkm48%40group.calendar.google.com&ctz=America%2FNew_York) to check whether the meeting is happening or not (no account required).
 
 As always, please join the [Enarx chat](https://chat.enarx.dev) for more information, to get to know the community and find ways to get involved in all things Enarx.
 
 
-This wiki is currently used to store outreach meeting notes.
+This wiki was used to store outreach meeting notes. They are now listed at:
+
 
 ## meeting notes
 - [2020-05-29 Outreach meeting](https://github.com/enarx/outreach/wiki/2020-05-29)
