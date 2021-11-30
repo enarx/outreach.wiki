@@ -1,5 +1,3 @@
-# Conference topics
-
 The Enarx project can apply to a variety of conferences and cover a wide range of topics. Below is an extensive list of relevant topics:
 - Security & Confidential Computing
 - Data protection & privacy
@@ -21,7 +19,7 @@ Security and Confidential Computing are core topics for the Enarx project. We ca
 - What's Enarx?
 - The importance of open source to security and Confidential Computing
 
-We could apply to a conference as a standalone project, or in collaboration with the Confidential Computing Consortium. One key advantage of working together with the Confidential Computing Consortium is that we could have a booth or organize a panel with other CCC projects. One example is the panel discussion that happened at the Open Source Summit 2021:
+We could apply to a conference as a standalone project, or in collaboration with the [Confidential Computing Consortium](https://confidentialcomputing.io/). One key advantage of working together with the Confidential Computing Consortium is that we could have a booth or organize a panel with other CCC projects. One example is the panel discussion that happened at the Open Source Summit 2021:
 - Panel Discussion: Evolving the Confidential Computing Consortium: Non-profit Collaboration for Growth
 
 We can also collaborate with hardware manufacturers (Intel, AMD, Intel, Arm) for talks or booth presence:
@@ -46,7 +44,7 @@ Lastly, we could cover the launch of Mike's book, which will help bring visibili
 
 ## Data protection & privacy
 
-There are several conferences that have emerged recently with a focus on data protection and privacy, including Rightscon and ForumEurope's Data Protection and Privacy Conference. These events frequently have the presence of data policy executives and officials.
+There are several conferences that have emerged recently with a focus on data protection and privacy, including [RightsCon](https://www.rightscon.org/) and ForumEurope's [Data Protection and Privacy Conference](https://dataprotection-conference.com/). These events frequently have the presence of data policy executives and officials.
 
 Confidential Computing can play a key role here, and there's an opportunity for us to inform and shape these policies:
 - The role of Confidential Computing in Banking & Financing.
@@ -63,7 +61,7 @@ When we get Kubernetes integration, we can apply to KubeCon + CloudNativeCon:
 We can also collaborate with cloud providers (Azure, GCP, etc) for booth presence and talks:
 - Running Enarx on Azure for Confidential Computing.
 
- Finally, we can highlight Nathaniel's work on Wyracan:
+ Finally, we can highlight Nathaniel's work on [Wyrcan](https://gitlab.com/wyrcan/wyrcan):
 - Wyrcan: the container bootloader
 - Wild Word of Wyrcan.
 
@@ -77,7 +75,7 @@ There are several DevOps conferences and meetups happening globally, and these a
 
 ## Fintech
 
-There are serveral verticals we could explore for Confidential Computing. One of them in fintech. The FINOS project from the Linux Foundation has a dedicated conference called Open Source Strategy Forum:
+There are several verticals we could explore for Confidential Computing. One of them in fintech. The FINOS project from the Linux Foundation has a dedicated conference called [Open Source Strategy Forum](https://events.linuxfoundation.org/open-source-strategy-forum/):
 - State of the art in security for the banking & financial services
 
 ## Data & AI
@@ -87,14 +85,14 @@ Data and AI are critical for businesses, government, and research, and there is 
 
 ## WebAssembly
 
-WebAssembly is key to the Enarx project, as this is how we deploy applications to the Cloud. There is a growing community around WebAssembly. Currently the Bytecode Alliance is focused on the developers of the tools as a target audience, but there's a new group called Wasm.builders interested in growing the community of users of WebAssembly. Much like our collaboration with the CCC, we could collaborate with the Bytecode Alliance and the Wasm.builders to jointly present talks and have a booth presence at conferences:
+WebAssembly is key to the Enarx project, as this is how we deploy applications to the Cloud. There is a growing community around WebAssembly. Currently the Bytecode Alliance is focused on the developers of the tools as a target audience, but there's a new group called Wasm.builders interested in growing the community of users of WebAssembly. Much like our collaboration with the CCC, we could collaborate with the [Bytecode Alliance](https://bytecodealliance.org/) and the Wasm.builders to jointly present talks and have a booth presence at conferences:
 - Write once, run everywhere (for real this time)
 - WebAssembly and Confidential Computing: the perfect combination
 - WebAssembly as a consistent platform for Confidential Computing
 
 ## Rust
 
-Enarx is implemented in Rust and we should also engage with the community, showcasing not only Enarx but other adjacent projects, like ciborium or mmarinus:
+Enarx is implemented in Rust and we should also engage with the community, showcasing not only Enarx but other adjacent projects, like [ciborium](https://github.com/enarx/ciborium) or [mmarinus](https://github.com/enarx/mmarinus/):
 - Crates of Enarx
 - What are Naked Functions?
 
