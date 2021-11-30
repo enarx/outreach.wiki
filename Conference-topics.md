@@ -35,7 +35,7 @@ Or focus on standards collaboration at the CCC, IETF, and other organizations:
 - An overview of IETF Remote Attestation
 
 We can also collaborate with Academia:
-- Overview Confidential computing security models
+- Overview of Confidential Computing security models
 - Vulnerabilities and attacks in TEEs
 
 Lastly, we could cover the launch of Mike's book, which will help bring visibility to the Enarx project:
@@ -80,7 +80,7 @@ There are several verticals we could explore for Confidential Computing. One of 
 
 ## Data & AI
 
-Data and AI are critical for businesses, government, and research, and there is an increasing need to protect this data both in terms of confidentiality as well as integrity. Enarx can play a key role here:  
+Data and AI are critical for businesses, government, and research, and there is an increasing need to protect this data both in terms of confidentiality as well as integrity. Enarx can play a role here:  
 - Data protecting in Multiparty computation  
 
 ## WebAssembly
